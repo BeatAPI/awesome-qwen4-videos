@@ -1,8 +1,8 @@
 # Up house: model comparison
 
-[![Up house: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/up-house-comparison-033620/poster-2738660a36e7.jpg)](https://beatapi.io/prompts/qwen4/up-house-comparison-033620?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Up house: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/up-house-comparison-033620/poster-2738660a36e7.jpg)](https://beatapi.io/prompts/qwen4/up-house-comparison-033620?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/up-house-comparison-033620?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/up-house-comparison-033620?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [noclipepe](https://x.com/noclipepe/status/2122253925588033620)

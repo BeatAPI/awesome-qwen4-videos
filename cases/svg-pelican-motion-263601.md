@@ -1,8 +1,8 @@
 # SVG pelican cycling animation
 
-[![SVG pelican cycling animation](https://cdn.beatapi.io/prompt-gallery/qwen4/svg-pelican-motion-263601/poster-eaa1f66820bc.jpg)](https://beatapi.io/prompts/qwen4/svg-pelican-motion-263601?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![SVG pelican cycling animation](https://cdn.beatapi.io/prompt-gallery/qwen4/svg-pelican-motion-263601/poster-eaa1f66820bc.jpg)](https://beatapi.io/prompts/qwen4/svg-pelican-motion-263601?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/svg-pelican-motion-263601?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/svg-pelican-motion-263601?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [oldfrog123](https://x.com/oldfrog123/status/2122161445488263601)

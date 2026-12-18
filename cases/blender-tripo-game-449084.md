@@ -1,8 +1,8 @@
 # Game demo with Blender and Tripo
 
-[![Game demo with Blender and Tripo](https://cdn.beatapi.io/prompt-gallery/qwen4/blender-tripo-game-449084/poster-39c57e26bbb3.jpg)](https://beatapi.io/prompts/qwen4/blender-tripo-game-449084?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Game demo with Blender and Tripo](https://cdn.beatapi.io/prompt-gallery/qwen4/blender-tripo-game-449084/poster-39c57e26bbb3.jpg)](https://beatapi.io/prompts/qwen4/blender-tripo-game-449084?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/blender-tripo-game-449084?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/blender-tripo-game-449084?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [Pluvio9yte](https://x.com/Pluvio9yte/status/2122250996248449084)

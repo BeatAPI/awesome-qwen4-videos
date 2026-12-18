@@ -1,8 +1,8 @@
 # Liberty Island in 1886
 
-[![Liberty Island in 1886](https://cdn.beatapi.io/prompt-gallery/qwen4/liberty-island-1886-433422/poster-96350705799a.jpg)](https://beatapi.io/prompts/qwen4/liberty-island-1886-433422?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Liberty Island in 1886](https://cdn.beatapi.io/prompt-gallery/qwen4/liberty-island-1886-433422/poster-96350705799a.jpg)](https://beatapi.io/prompts/qwen4/liberty-island-1886-433422?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/liberty-island-1886-433422?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/liberty-island-1886-433422?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [EamonMcKiernan5](https://x.com/EamonMcKiernan5/status/2121946431703433422)

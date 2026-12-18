@@ -1,8 +1,8 @@
 # Earth visualization: Qwen vs GPT
 
-[![Earth visualization: Qwen vs GPT](https://cdn.beatapi.io/prompt-gallery/qwen4/earth-data-comparison-471251/poster-11c956387ac9.jpg)](https://beatapi.io/prompts/qwen4/earth-data-comparison-471251?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Earth visualization: Qwen vs GPT](https://cdn.beatapi.io/prompt-gallery/qwen4/earth-data-comparison-471251/poster-11c956387ac9.jpg)](https://beatapi.io/prompts/qwen4/earth-data-comparison-471251?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/earth-data-comparison-471251?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/earth-data-comparison-471251?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [Stargridcompass](https://x.com/Stargridcompass/status/2122206489280471251)

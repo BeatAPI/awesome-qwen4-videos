@@ -1,8 +1,8 @@
 # Doom with Gaussian splats
 
-[![Doom with Gaussian splats](https://cdn.beatapi.io/prompt-gallery/qwen4/gaussian-splat-doom-010388/poster-73ae7825f3eb.jpg)](https://beatapi.io/prompts/qwen4/gaussian-splat-doom-010388?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Doom with Gaussian splats](https://cdn.beatapi.io/prompt-gallery/qwen4/gaussian-splat-doom-010388/poster-73ae7825f3eb.jpg)](https://beatapi.io/prompts/qwen4/gaussian-splat-doom-010388?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/gaussian-splat-doom-010388?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/gaussian-splat-doom-010388?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [DrTBehrens](https://x.com/DrTBehrens/status/2122018725977010388)

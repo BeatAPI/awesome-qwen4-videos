@@ -1,8 +1,8 @@
 # Voxel pagoda study
 
-[![Voxel pagoda study](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-pagoda-205870/poster-0b256bb03a72.jpg)](https://beatapi.io/prompts/qwen4/voxel-pagoda-205870?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Voxel pagoda study](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-pagoda-205870/poster-0b256bb03a72.jpg)](https://beatapi.io/prompts/qwen4/voxel-pagoda-205870?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-pagoda-205870?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-pagoda-205870?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [dragono64v](https://x.com/dragono64v/status/2122170904063205870)

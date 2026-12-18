@@ -1,8 +1,8 @@
 # Wrecking ball physics: Qwen vs Sonnet
 
-[![Wrecking ball physics: Qwen vs Sonnet](https://cdn.beatapi.io/prompt-gallery/qwen4/wrecking-ball-physics-437262/poster-c2e4cc6f82e3.jpg)](https://beatapi.io/prompts/qwen4/wrecking-ball-physics-437262?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Wrecking ball physics: Qwen vs Sonnet](https://cdn.beatapi.io/prompt-gallery/qwen4/wrecking-ball-physics-437262/poster-c2e4cc6f82e3.jpg)](https://beatapi.io/prompts/qwen4/wrecking-ball-physics-437262?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/wrecking-ball-physics-437262?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/wrecking-ball-physics-437262?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [Josjesk](https://x.com/Josjesk/status/2120570762591437262)

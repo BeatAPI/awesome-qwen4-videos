@@ -2,7 +2,7 @@
 
 Open an issue with the original creator URL, exact Qwen model/version, original recording, tools used, and the prompt if the creator published it. Include reference assets and follow-up instructions when available. Label comparisons and sponsored demonstrations.
 
-Maintainers verify attribution, remove duplicate media by SHA-256, archive a complete playback copy and poster on the permanent BeatAPI CDN, and create the matching BeatAPI case before adding a primary preview link. Source URLs are attribution only. Do not substitute another gallery or an X/Reddit page for playback.
+Maintainers verify attribution, remove duplicate media by SHA-256, archive a complete playback copy and poster on the permanent BeatAPI CDN, and create the matching BeatAPI case before adding a primary preview link. Source URLs are attribution only. Do not substitute another gallery or an external social page for playback.
 
 Keep Max and Max-Preview distinct. Anonymous models and unconfirmed model claims stay in the research queue. A title or task description is not a complete original prompt. Keep unavailable prompts explicit.
 
@@ -14,7 +14,7 @@ No automated posting is part of this repository. Share a specific case with an h
 
 ## README presentation
 
-Keep a real-example cover in `assets/readme-cover.png` (the reproducible 1600 × 560 layout is `assets/cover-layout.html`). Store each credited source poster in `assets/posters/<case-id>.jpg`. The generator renders six highlights in a three-column grid, followed by the remaining cases grouped by use. Category counts include highlights; featured cases have text links within their category. Keep the cover compact, use the official `assets/beatapi-logo.png`, and show the six highlights immediately after one short intro and one action/count row. Place the inline category directory after the highlights, and the smaller website screenshot sits in the usage guide. Keep model variant, tools and duration on one compact line, followed by the prompt/case-note link and creator credit. Every image and playback action leads to the corresponding BeatAPI page; creator links remain attribution. Do not replace the visual catalog with a metadata-only table.
+Keep a real-example cover in `assets/readme-hero.webp`. Store each credited source poster in `assets/posters/<case-id>.jpg`. The generator renders six highlights in a three-column grid, followed by the remaining cases grouped by use. Category counts include highlights; featured cases have text links within their category. Keep the opening compact so visitors reach the first visual gallery row immediately after the hero, title, action links, and single-line category navigation. Keep each card strictly to three lines under the thumbnail: title, creator + prompt/watch links, and compact metadata. Every image and playback action leads to the corresponding BeatAPI page; creator links remain attribution. Do not replace the visual catalog with a metadata-only table.
 
 ## Maintenance
 

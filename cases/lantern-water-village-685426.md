@@ -1,8 +1,8 @@
 # Lantern village on the water
 
-[![Lantern village on the water](https://cdn.beatapi.io/prompt-gallery/qwen4/lantern-water-village-685426/poster-e3bee9d6ab75.jpg)](https://beatapi.io/prompts/qwen4/lantern-water-village-685426?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Lantern village on the water](https://cdn.beatapi.io/prompt-gallery/qwen4/lantern-water-village-685426/poster-e3bee9d6ab75.jpg)](https://beatapi.io/prompts/qwen4/lantern-water-village-685426?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/lantern-water-village-685426?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/lantern-water-village-685426?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [ItsmeAjayKV](https://x.com/ItsmeAjayKV/status/2121298050878685426)

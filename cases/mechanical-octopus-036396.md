@@ -1,8 +1,8 @@
 # Mechanical octopus
 
-[![Mechanical octopus](https://cdn.beatapi.io/prompt-gallery/qwen4/mechanical-octopus-036396/poster-aa1bafea77b9.jpg)](https://beatapi.io/prompts/qwen4/mechanical-octopus-036396?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Mechanical octopus](https://cdn.beatapi.io/prompt-gallery/qwen4/mechanical-octopus-036396/poster-aa1bafea77b9.jpg)](https://beatapi.io/prompts/qwen4/mechanical-octopus-036396?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mechanical-octopus-036396?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mechanical-octopus-036396?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [mspd4100](https://x.com/mspd4100/status/2122202467891036396)

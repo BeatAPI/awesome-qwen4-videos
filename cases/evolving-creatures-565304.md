@@ -1,8 +1,8 @@
 # Creatures learning to walk
 
-[![Creatures learning to walk](https://cdn.beatapi.io/prompt-gallery/qwen4/evolving-creatures-565304/poster-d00759d0a360.jpg)](https://beatapi.io/prompts/qwen4/evolving-creatures-565304?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Creatures learning to walk](https://cdn.beatapi.io/prompt-gallery/qwen4/evolving-creatures-565304/poster-d00759d0a360.jpg)](https://beatapi.io/prompts/qwen4/evolving-creatures-565304?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/evolving-creatures-565304?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/evolving-creatures-565304?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4 (variant unspecified) (creator-reported)
 - Creator: [aijoey](https://x.com/aijoey/status/2118744280491565304)

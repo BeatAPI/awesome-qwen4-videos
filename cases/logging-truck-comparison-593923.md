@@ -1,8 +1,8 @@
 # Mountain logging truck: model comparison
 
-[![Mountain logging truck: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/logging-truck-comparison-593923/poster-606c1ad0d850.jpg)](https://beatapi.io/prompts/qwen4/logging-truck-comparison-593923?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![Mountain logging truck: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/logging-truck-comparison-593923/poster-606c1ad0d850.jpg)](https://beatapi.io/prompts/qwen4/logging-truck-comparison-593923?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/logging-truck-comparison-593923?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/logging-truck-comparison-593923?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [Aurora0x3f](https://x.com/Aurora0x3f/status/2122213713650593923)

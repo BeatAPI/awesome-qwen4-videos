@@ -1,8 +1,8 @@
 # A spider builds a web
 
-[![A spider builds a web](https://cdn.beatapi.io/prompt-gallery/qwen4/spider-web-214830/poster-56cb3ef98b42.jpg)](https://beatapi.io/prompts/qwen4/spider-web-214830?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)
+[![A spider builds a web](https://cdn.beatapi.io/prompt-gallery/qwen4/spider-web-214830/poster-56cb3ef98b42.jpg)](https://beatapi.io/prompts/qwen4/spider-web-214830?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/spider-web-214830?utm_source=github&utm_medium=gallery&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/spider-web-214830?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [he1000se](https://x.com/he1000se/status/2122178066273214830)
