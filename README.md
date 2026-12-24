@@ -8,7 +8,7 @@
 
 Curated **97 first-party X creator Qwen 4 cases** (98 hosted recordings, 28 published prompts) spanning architecture, code animation, Three.js / WebGL worlds, and workflow comparisons — archived and hosted by [BeatAPI](https://beatapi.io/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos).
 
-**[Live Qwen 4 Gallery](https://beatapi.io/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · **[Qwen 4 API](https://beatapi.io/qwen4-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [Catalog JSON](./cases/catalog.json)
+**[Live Qwen 4 Gallery](https://beatapi.io/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · **[Qwen 4 API](https://beatapi.io/qwen4-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [Catalog JSON](./cases/catalog.json)
 
 [Highlights (6)](#highlights) · [Architecture & building (14)](#architecture) · [Animation & explainers (41)](#animation) · [3D worlds & games (37)](#worlds) · [Workflow comparisons (5)](#workflows) · [How to use](#how-to-use)
 

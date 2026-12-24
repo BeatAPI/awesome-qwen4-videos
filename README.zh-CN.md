@@ -8,7 +8,7 @@
 
 收录 **97 个第一方 X 创作者 Qwen 4 案例**（98 段自托管视频、28 条公开提示词），覆盖建筑搭建、代码动画、Three.js / WebGL 场景与工作流对比——由 [BeatAPI](https://beatapi.io/zh/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) 归档托管。
 
-**[观看全部案例](https://beatapi.io/zh/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · **[千问 4 API](https://beatapi.io/zh/qwen4-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · [实时定价](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [案例 JSON](./cases/catalog.json)
+**[观看全部案例](https://beatapi.io/zh/qwen4-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · **[千问 4 API](https://beatapi.io/zh/qwen4-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos)** · [实时定价](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-videos) · [案例 JSON](./cases/catalog.json)
 
 [精选六例 (6)](#highlights) · [建筑与搭建 (14)](#architecture) · [动画与讲解 (41)](#animation) · [三维场景与游戏 (37)](#worlds) · [工作流对照 (5)](#workflows) · [使用方法](#how-to-use)
 
