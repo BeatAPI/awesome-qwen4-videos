@@ -1,8 +1,8 @@
 # Alpine ski village diorama
 
-[![Alpine ski village diorama](https://cdn.beatapi.io/prompt-gallery/qwen4/alpine-ski-village-349037/poster-c64c1241ad69.jpg)](https://beatapi.io/prompts/qwen4/alpine-ski-village-349037?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Alpine ski village diorama](https://cdn.beatapi.io/prompt-gallery/qwen4/alpine-ski-village-349037/poster-c64c1241ad69.jpg)](https://beatapi.io/prompts/qwen4/alpine-ski-village-349037?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/alpine-ski-village-349037?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/alpine-ski-village-349037?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [manateelazycat](https://x.com/manateelazycat/status/2122244867099349037)

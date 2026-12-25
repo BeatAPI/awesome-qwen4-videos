@@ -1,8 +1,8 @@
 # Emberfall Isle at sunset
 
-[![Emberfall Isle at sunset](https://cdn.beatapi.io/prompt-gallery/qwen4/emberfall-isle-570832/poster-b84986218c42.jpg)](https://beatapi.io/prompts/qwen4/emberfall-isle-570832?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Emberfall Isle at sunset](https://cdn.beatapi.io/prompt-gallery/qwen4/emberfall-isle-570832/poster-b84986218c42.jpg)](https://beatapi.io/prompts/qwen4/emberfall-isle-570832?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/emberfall-isle-570832?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/emberfall-isle-570832?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [iam_chonchol](https://x.com/iam_chonchol/status/2120930740158570832)

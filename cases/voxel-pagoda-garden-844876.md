@@ -1,8 +1,8 @@
 # Voxel pagoda garden
 
-[![Voxel pagoda garden](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-pagoda-garden-844876/poster-e43e02529ad8.jpg)](https://beatapi.io/prompts/qwen4/voxel-pagoda-garden-844876?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Voxel pagoda garden](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-pagoda-garden-844876/poster-e43e02529ad8.jpg)](https://beatapi.io/prompts/qwen4/voxel-pagoda-garden-844876?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-pagoda-garden-844876?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-pagoda-garden-844876?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [Chris_Wozniczek](https://x.com/Chris_Wozniczek/status/2121680565111844876)

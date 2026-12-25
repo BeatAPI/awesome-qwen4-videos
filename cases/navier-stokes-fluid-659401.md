@@ -1,8 +1,8 @@
 # Mouse-painted fluid simulation
 
-[![Mouse-painted fluid simulation](https://cdn.beatapi.io/prompt-gallery/qwen4/navier-stokes-fluid-659401/poster-1bde79f6b65a.jpg)](https://beatapi.io/prompts/qwen4/navier-stokes-fluid-659401?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Mouse-painted fluid simulation](https://cdn.beatapi.io/prompt-gallery/qwen4/navier-stokes-fluid-659401/poster-1bde79f6b65a.jpg)](https://beatapi.io/prompts/qwen4/navier-stokes-fluid-659401?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/navier-stokes-fluid-659401?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/navier-stokes-fluid-659401?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4 (variant unspecified) (creator-reported)
 - Creator: [aijoey](https://x.com/aijoey/status/2118760101263659401)

@@ -1,8 +1,8 @@
 # Six-legged robot with inverse kinematics
 
-[![Six-legged robot with inverse kinematics](https://cdn.beatapi.io/prompt-gallery/qwen4/hexapod-robot-249511/poster-098eaeb7d4ca.jpg)](https://beatapi.io/prompts/qwen4/hexapod-robot-249511?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Six-legged robot with inverse kinematics](https://cdn.beatapi.io/prompt-gallery/qwen4/hexapod-robot-249511/poster-098eaeb7d4ca.jpg)](https://beatapi.io/prompts/qwen4/hexapod-robot-249511?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/hexapod-robot-249511?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/hexapod-robot-249511?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [wherecall1](https://x.com/wherecall1/status/2121931679510249511)

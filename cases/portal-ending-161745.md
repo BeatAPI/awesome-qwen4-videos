@@ -1,8 +1,8 @@
 # Portal 2 ending in a browser
 
-[![Portal 2 ending in a browser](https://cdn.beatapi.io/prompt-gallery/qwen4/portal-ending-161745/poster-9e0206a82b59.jpg)](https://beatapi.io/prompts/qwen4/portal-ending-161745?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Portal 2 ending in a browser](https://cdn.beatapi.io/prompt-gallery/qwen4/portal-ending-161745/poster-9e0206a82b59.jpg)](https://beatapi.io/prompts/qwen4/portal-ending-161745?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/portal-ending-161745?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/portal-ending-161745?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [he1000se](https://x.com/he1000se/status/2122173095293161745)

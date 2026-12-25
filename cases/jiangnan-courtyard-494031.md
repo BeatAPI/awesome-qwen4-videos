@@ -1,8 +1,8 @@
 # Moonlit Jiangnan courtyard
 
-[![Moonlit Jiangnan courtyard](https://cdn.beatapi.io/prompt-gallery/qwen4/jiangnan-courtyard-494031/poster-deb117f0bfe0.jpg)](https://beatapi.io/prompts/qwen4/jiangnan-courtyard-494031?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Moonlit Jiangnan courtyard](https://cdn.beatapi.io/prompt-gallery/qwen4/jiangnan-courtyard-494031/poster-deb117f0bfe0.jpg)](https://beatapi.io/prompts/qwen4/jiangnan-courtyard-494031?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/jiangnan-courtyard-494031?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/jiangnan-courtyard-494031?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [bozhou_ai](https://x.com/bozhou_ai/status/2120528130599494031)

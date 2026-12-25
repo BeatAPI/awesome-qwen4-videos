@@ -1,8 +1,8 @@
 # 2D sandbox village: Qwen vs Gemini
 
-[![2D sandbox village: Qwen vs Gemini](https://cdn.beatapi.io/prompt-gallery/qwen4/sandbox-village-459841/poster-436f410c9d2c.jpg)](https://beatapi.io/prompts/qwen4/sandbox-village-459841?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![2D sandbox village: Qwen vs Gemini](https://cdn.beatapi.io/prompt-gallery/qwen4/sandbox-village-459841/poster-436f410c9d2c.jpg)](https://beatapi.io/prompts/qwen4/sandbox-village-459841?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/sandbox-village-459841?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/sandbox-village-459841?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [marcthecreatorr](https://x.com/marcthecreatorr/status/2122266495216459841)

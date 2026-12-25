@@ -1,8 +1,8 @@
 # Single-file 3D shooting game
 
-[![Single-file 3D shooting game](https://cdn.beatapi.io/prompt-gallery/qwen4/browser-shooter-968466/poster-d7b1f696dbad.jpg)](https://beatapi.io/prompts/qwen4/browser-shooter-968466?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Single-file 3D shooting game](https://cdn.beatapi.io/prompt-gallery/qwen4/browser-shooter-968466/poster-d7b1f696dbad.jpg)](https://beatapi.io/prompts/qwen4/browser-shooter-968466?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/browser-shooter-968466?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/browser-shooter-968466?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [niandwo](https://x.com/niandwo/status/2122179851901968466)

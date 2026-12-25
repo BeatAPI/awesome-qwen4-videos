@@ -1,8 +1,8 @@
 # Painting a fisherman, stroke by stroke
 
-[![Painting a fisherman, stroke by stroke](https://cdn.beatapi.io/prompt-gallery/qwen4/fisherman-oil-portrait-932340/poster-405999960a54.jpg)](https://beatapi.io/prompts/qwen4/fisherman-oil-portrait-932340?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Painting a fisherman, stroke by stroke](https://cdn.beatapi.io/prompt-gallery/qwen4/fisherman-oil-portrait-932340/poster-405999960a54.jpg)](https://beatapi.io/prompts/qwen4/fisherman-oil-portrait-932340?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/fisherman-oil-portrait-932340?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/fisherman-oil-portrait-932340?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [ItsmeAjayKV](https://x.com/ItsmeAjayKV/status/2122038770421932340)
