@@ -1,8 +1,8 @@
 # Bugatti assembly animation
 
-[![Bugatti assembly animation](https://cdn.beatapi.io/prompt-gallery/qwen4/bugatti-assembly-229431/poster-c183843c2037.jpg)](https://beatapi.io/prompts/qwen4/bugatti-assembly-229431?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Bugatti assembly animation](https://cdn.beatapi.io/prompt-gallery/qwen4/bugatti-assembly-229431/poster-c183843c2037.jpg)](https://beatapi.io/prompts/qwen4/bugatti-assembly-229431?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/bugatti-assembly-229431?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/bugatti-assembly-229431?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4 (variant unspecified) (creator-reported)
 - Creator: [KobinFlow](https://x.com/KobinFlow/status/2122320934187229431)

@@ -1,8 +1,8 @@
 # Animated ISP landing page
 
-[![Animated ISP landing page](https://cdn.beatapi.io/prompt-gallery/qwen4/premium-isp-355486/poster-a2aa35658ba8.jpg)](https://beatapi.io/prompts/qwen4/premium-isp-355486?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Animated ISP landing page](https://cdn.beatapi.io/prompt-gallery/qwen4/premium-isp-355486/poster-a2aa35658ba8.jpg)](https://beatapi.io/prompts/qwen4/premium-isp-355486?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/premium-isp-355486?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/premium-isp-355486?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [atomtanstudio](https://x.com/atomtanstudio/status/2122158449161355486)

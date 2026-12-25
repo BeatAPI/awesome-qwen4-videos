@@ -1,8 +1,8 @@
 # Procedurally drawn passionflower
 
-[![Procedurally drawn passionflower](https://cdn.beatapi.io/prompt-gallery/qwen4/passionflower-335251/poster-2a663cdaf849.jpg)](https://beatapi.io/prompts/qwen4/passionflower-335251?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Procedurally drawn passionflower](https://cdn.beatapi.io/prompt-gallery/qwen4/passionflower-335251/poster-2a663cdaf849.jpg)](https://beatapi.io/prompts/qwen4/passionflower-335251?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/passionflower-335251?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/passionflower-335251?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [InCartersEyes](https://x.com/InCartersEyes/status/2122190090512335251)

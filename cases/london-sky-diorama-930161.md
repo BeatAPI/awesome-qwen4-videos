@@ -1,8 +1,8 @@
 # London floating-island diorama
 
-[![London floating-island diorama](https://cdn.beatapi.io/prompt-gallery/qwen4/london-sky-diorama-930161/poster-b2c8e4739abb.jpg)](https://beatapi.io/prompts/qwen4/london-sky-diorama-930161?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![London floating-island diorama](https://cdn.beatapi.io/prompt-gallery/qwen4/london-sky-diorama-930161/poster-b2c8e4739abb.jpg)](https://beatapi.io/prompts/qwen4/london-sky-diorama-930161?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/london-sky-diorama-930161?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/london-sky-diorama-930161?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4 (variant unspecified) (creator-reported)
 - Creator: [RezAIT00](https://x.com/RezAIT00/status/2122170984832930161)

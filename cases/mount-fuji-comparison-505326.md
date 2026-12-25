@@ -1,8 +1,8 @@
 # Mount Fuji: Qwen vs Opus
 
-[![Mount Fuji: Qwen vs Opus](https://cdn.beatapi.io/prompt-gallery/qwen4/mount-fuji-comparison-505326/poster-915368da06d4.jpg)](https://beatapi.io/prompts/qwen4/mount-fuji-comparison-505326?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Mount Fuji: Qwen vs Opus](https://cdn.beatapi.io/prompt-gallery/qwen4/mount-fuji-comparison-505326/poster-915368da06d4.jpg)](https://beatapi.io/prompts/qwen4/mount-fuji-comparison-505326?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mount-fuji-comparison-505326?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mount-fuji-comparison-505326?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [exploraX_](https://x.com/exploraX_/status/2122292875660505326)

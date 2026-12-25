@@ -1,8 +1,8 @@
 # Time is a flashlight: model comparison
 
-[![Time is a flashlight: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/time-flashlight-920447/poster-0370aaee295f.jpg)](https://beatapi.io/prompts/qwen4/time-flashlight-920447?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Time is a flashlight: model comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/time-flashlight-920447/poster-0370aaee295f.jpg)](https://beatapi.io/prompts/qwen4/time-flashlight-920447?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/time-flashlight-920447?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/time-flashlight-920447?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [Densitylucky](https://x.com/Densitylucky/status/2122186925343920447)

@@ -1,8 +1,8 @@
 # Qwen Code and DeepSeek Harness comparison
 
-[![Qwen Code and DeepSeek Harness comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/harness-comparison-659334/poster-1fe784995227.jpg)](https://beatapi.io/prompts/qwen4/harness-comparison-659334?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Qwen Code and DeepSeek Harness comparison](https://cdn.beatapi.io/prompt-gallery/qwen4/harness-comparison-659334/poster-1fe784995227.jpg)](https://beatapi.io/prompts/qwen4/harness-comparison-659334?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/harness-comparison-659334?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/harness-comparison-659334?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [EamonMcKiernan5](https://x.com/EamonMcKiernan5/status/2122090559489659334)

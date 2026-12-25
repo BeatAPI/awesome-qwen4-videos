@@ -1,8 +1,8 @@
 # Interactive Chongqing hotpot
 
-[![Interactive Chongqing hotpot](https://cdn.beatapi.io/prompt-gallery/qwen4/chongqing-hotpot-887127/poster-0a574464f369.jpg)](https://beatapi.io/prompts/qwen4/chongqing-hotpot-887127?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Interactive Chongqing hotpot](https://cdn.beatapi.io/prompt-gallery/qwen4/chongqing-hotpot-887127/poster-0a574464f369.jpg)](https://beatapi.io/prompts/qwen4/chongqing-hotpot-887127?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/chongqing-hotpot-887127?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/chongqing-hotpot-887127?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [bengtatsu](https://x.com/bengtatsu/status/2120466994457887127)

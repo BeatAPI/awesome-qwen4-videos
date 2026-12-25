@@ -1,8 +1,8 @@
 # Voxel Eiffel Tower scene
 
-[![Voxel Eiffel Tower scene](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-eiffel-966418/poster-39e910b1538e.jpg)](https://beatapi.io/prompts/qwen4/voxel-eiffel-966418?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Voxel Eiffel Tower scene](https://cdn.beatapi.io/prompt-gallery/qwen4/voxel-eiffel-966418/poster-39e910b1538e.jpg)](https://beatapi.io/prompts/qwen4/voxel-eiffel-966418?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-eiffel-966418?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/voxel-eiffel-966418?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [nawariokra](https://x.com/nawariokra/status/2122206601217966418)

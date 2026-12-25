@@ -1,8 +1,8 @@
 # Interactive Sanxingdui bronze tree
 
-[![Interactive Sanxingdui bronze tree](https://cdn.beatapi.io/prompt-gallery/qwen4/sanxingdui-tree-346275/poster-0549f1ba950f.jpg)](https://beatapi.io/prompts/qwen4/sanxingdui-tree-346275?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Interactive Sanxingdui bronze tree](https://cdn.beatapi.io/prompt-gallery/qwen4/sanxingdui-tree-346275/poster-0549f1ba950f.jpg)](https://beatapi.io/prompts/qwen4/sanxingdui-tree-346275?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/sanxingdui-tree-346275?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/sanxingdui-tree-346275?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max-Preview (creator-reported)
 - Creator: [bengtatsu](https://x.com/bengtatsu/status/2120365514841346275)

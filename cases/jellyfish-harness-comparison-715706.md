@@ -1,8 +1,8 @@
 # Glowing jellyfish: two coding tools
 
-[![Glowing jellyfish: two coding tools](https://cdn.beatapi.io/prompt-gallery/qwen4/jellyfish-harness-comparison-715706/poster-c81611b950f4.jpg)](https://beatapi.io/prompts/qwen4/jellyfish-harness-comparison-715706?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Glowing jellyfish: two coding tools](https://cdn.beatapi.io/prompt-gallery/qwen4/jellyfish-harness-comparison-715706/poster-c81611b950f4.jpg)](https://beatapi.io/prompts/qwen4/jellyfish-harness-comparison-715706?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/jellyfish-harness-comparison-715706?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/jellyfish-harness-comparison-715706?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [superalesha](https://x.com/superalesha/status/2120718224031715706)

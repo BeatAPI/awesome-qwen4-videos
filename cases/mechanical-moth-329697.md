@@ -1,8 +1,8 @@
 # A mechanical moth awakens
 
-[![A mechanical moth awakens](https://cdn.beatapi.io/prompt-gallery/qwen4/mechanical-moth-329697/poster-a46c004f8215.jpg)](https://beatapi.io/prompts/qwen4/mechanical-moth-329697?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![A mechanical moth awakens](https://cdn.beatapi.io/prompt-gallery/qwen4/mechanical-moth-329697/poster-a46c004f8215.jpg)](https://beatapi.io/prompts/qwen4/mechanical-moth-329697?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mechanical-moth-329697?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/mechanical-moth-329697?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4 (variant unspecified) (creator-reported)
 - Creator: [Cara_Mosquito](https://x.com/Cara_Mosquito/status/2122289829807329697)

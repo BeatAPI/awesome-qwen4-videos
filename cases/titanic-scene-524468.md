@@ -1,8 +1,8 @@
 # Titanic scene in 3D
 
-[![Titanic scene in 3D](https://cdn.beatapi.io/prompt-gallery/qwen4/titanic-scene-524468/poster-337cea795fb0.jpg)](https://beatapi.io/prompts/qwen4/titanic-scene-524468?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)
+[![Titanic scene in 3D](https://cdn.beatapi.io/prompt-gallery/qwen4/titanic-scene-524468/poster-337cea795fb0.jpg)](https://beatapi.io/prompts/qwen4/titanic-scene-524468?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)
 
-**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/titanic-scene-524468?utm_source=github&utm_medium=case&utm_campaign=awesome-qwen4-videos)**
+**[Watch this case on BeatAPI →](https://beatapi.io/prompts/qwen4/titanic-scene-524468?utm_source=github&utm_medium=referral&utm_campaign=awesome-qwen4-videos)**
 
 - Model: Qwen4-Max (creator-reported)
 - Creator: [Aurora0x3f](https://x.com/Aurora0x3f/status/2122260111502524468)
